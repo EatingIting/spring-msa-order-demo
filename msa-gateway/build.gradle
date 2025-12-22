@@ -43,6 +43,11 @@ dependencies {
     //스프링 3.5 이후에 webflux-gateway사용으로 사용으로 권고됨
 	//implementation 'org.springframework.cloud:spring-cloud-starter-gateway'
     implementation 'org.springframework.cloud:spring-cloud-starter-gateway-server-webflux'
+
+    //유레카
+    implementation 'org.springframework.cloud:spring-cloud-starter-netflix-eureka-client'
+
+
 }
 
 tasks.named('test') {
