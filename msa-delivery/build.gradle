@@ -38,8 +38,9 @@ dependencies {
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 
-    //유레카
-    implementation 'org.springframework.cloud:spring-cloud-starter-netflix-eureka-client'
+
+	//유레카
+	implementation 'org.springframework.cloud:spring-cloud-starter-netflix-eureka-client'
 
 	//RabbitMQ
 	implementation 'org.springframework.boot:spring-boot-starter-amqp'
